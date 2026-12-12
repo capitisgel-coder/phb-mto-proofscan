@@ -202,7 +202,7 @@
 (() => {
 'use strict';
 // Paste the deployed Apps Script Web App URL ending in /exec here.
-const CONFIG = { API_URL: 'https://script.google.com/macros/s/AKfycbx9YvSv3Sw4yx7xCXeLxIXOQTx_UuOgMseoO_b4a8U/dev' };
+const CONFIG = { API_URL: 'https://script.google.com/macros/s/AKfycbz6_S4qPstunURipDCtAB85X4thqdxMKjTJL9iV3Zi5KnS_fMU4gJJaeHB_g6FbsFQx/exec' };
 const $ = id => document.getElementById(id), video=$('video'), flash=$('flash'), dot=$('dot'), statusText=$('statusText'), camSel=$('camSel'), gallery=$('gallery'), empty=$('empty'), countEl=$('count');
 const PARENT_PREFIX='MTP', ITEM_PREFIX='MTB';
 let stream=null, camId='', camSeq=0, lastFrameAt=0, currentMtp='', lastScan='', token=sessionStorage.getItem('ps_token')||'', manifest=null, dest=null, sheetRows=[], fetchedAt=0, rejected=0;
