@@ -202,7 +202,7 @@
 (() => {
 'use strict';
 // Paste the deployed Apps Script Web App URL ending in /exec here.
-const CONFIG = { API_URL: 'PASTE_YOUR_APPS_SCRIPT_WEB_APP_URL_HERE' };
+const CONFIG = { API_URL: 'https://docs.google.com/spreadsheets/d/1dV7K6OlDun7f1-qcq6ny51rHYDEDzT6kczwD6ar7fkk/edit?usp=sharing' };
 const $ = id => document.getElementById(id), video=$('video'), flash=$('flash'), dot=$('dot'), statusText=$('statusText'), camSel=$('camSel'), gallery=$('gallery'), empty=$('empty'), countEl=$('count');
 const PARENT_PREFIX='MTP', ITEM_PREFIX='MTB';
 let stream=null, camId='', camSeq=0, lastFrameAt=0, currentMtp='', lastScan='', token=sessionStorage.getItem('ps_token')||'', manifest=null, dest=null, sheetRows=[], fetchedAt=0, rejected=0;
